@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "email": "sanmitap@gmail.com",
+    "password": "Test@123"
+  },
+  "invalidUser": {
+    "email": "invalid@example.com",
+    "password": "WrongPass"
+  },
+  "newUser": {
+    "name": "AutomationUser3",
+    "email": "AutomationUser3@example.com",
+    "password": "SecurePassword4532"
+  }
+}

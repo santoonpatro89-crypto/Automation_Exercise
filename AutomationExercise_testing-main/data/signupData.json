@@ -1,0 +1,21 @@
+{
+  "newUser": {
+    "firstName": "sanmita",
+    "lastName": "pattanaik",
+    "password": "Test@123",
+    "dob": {
+      "day": "10",
+      "month": "5",
+      "year": "1999"
+    },
+    "address": {
+      "line1": "EPIP Area",
+      "line2": "ITPL Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "zipcode": "560066"
+    },
+    "mobileNumber": "1234567890"
+  }
+}
